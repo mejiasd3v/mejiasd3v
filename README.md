@@ -6,7 +6,11 @@ One example is a trading statement that reports $93 after $7 in fees. The calcul
 
 ## Formal verification & open source
 
-- [crypto-tax-lean](https://github.com/mejiasd3v/crypto-tax-lean) — 48 Lean 4 proofs covering crypto taxes, prediction market gains and losses, and CSV reconciliation.
+- [crypto-tax-lean](https://github.com/mejiasd3v/crypto-tax-lean) — 67 Lean 4 theorems covering crypto taxes, prediction markets, CSV reconciliation, contractor payments and Stripe payouts.
+- [kalshi-csv-check](https://github.com/mejiasd3v/kalshi-csv-check) — Check Kalshi transaction fees, repeated rows and unsettled positions.
+- [1099-nec-2026-check](https://github.com/mejiasd3v/1099-nec-2026-check) — Total 2026 contractor payments by payee and flag missing W-9 details.
+- [1099-da-csv-check](https://github.com/mejiasd3v/1099-da-csv-check) — Compare exchange proceeds with Form 1099-DA and distinguish missing cost basis from an explicit zero.
+- [shopify-csv-lint](https://github.com/mejiasd3v/shopify-csv-lint) — Catch duplicate variants, inconsistent options and malformed prices or image URLs before a Shopify import.
 - [spanish-law-lean](https://github.com/mejiasd3v/spanish-law-lean) — Spanish legislation in Lean 4, with checks for cross-references and selected legal rules.
 - [pi-jev-router](https://github.com/mejiasd3v/pi-jev-router) — Automatic model routing for the Pi coding agent.
 - [autonomo-cli](https://github.com/mejiasd3v/autonomo-cli) — A read-only CLI for Spanish freelancers to retrieve tax and social security data as JSON.
