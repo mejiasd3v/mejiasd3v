@@ -6,7 +6,10 @@ One example is a trading statement that reports $93 after $7 in fees. The calcul
 
 ## Formal verification & open source
 
-- [crypto-tax-lean](https://github.com/mejiasd3v/crypto-tax-lean) — 67 Lean 4 theorems covering crypto taxes, prediction markets, CSV reconciliation, contractor payments and Stripe payouts.
+- [crypto-tax-lean](https://github.com/mejiasd3v/crypto-tax-lean) — 87 Lean 4 theorems covering crypto taxes, prediction markets, CSV reconciliation, contractor payments, Stripe payouts and Delaware franchise tax.
+- [delaware-franchise-tax-cli](https://github.com/mejiasd3v/delaware-franchise-tax-cli) — Compare Delaware franchise tax methods and calculate the total with the annual report fee.
+- [llms-txt-check](https://github.com/mejiasd3v/llms-txt-check) — Validate llms.txt and check which AI crawlers robots.txt allows.
+- [qbo-csv-lint](https://github.com/mejiasd3v/qbo-csv-lint) — Check QuickBooks Online bank CSVs and reconcile totals to the cent.
 - [kalshi-csv-check](https://github.com/mejiasd3v/kalshi-csv-check) — Check Kalshi transaction fees, repeated rows and unsettled positions.
 - [1099-nec-2026-check](https://github.com/mejiasd3v/1099-nec-2026-check) — Total 2026 contractor payments by payee and flag missing W-9 details.
 - [1099-da-csv-check](https://github.com/mejiasd3v/1099-da-csv-check) — Compare exchange proceeds with Form 1099-DA and distinguish missing cost basis from an explicit zero.
