@@ -4,6 +4,12 @@ I’m [@mejiasd3v](https://github.com/mejiasd3v), a software engineer in Madrid.
 
 One example is a trading statement that reports $93 after $7 in fees. The calculator needs to recover the $100 gross amount without deducting the fee twice. That’s one of the cases I model in Lean.
 
+## Shipping a static site?
+
+I built [FormsFort’s HTML form generator](https://www.formsfort.com/tools/html-form-template-generator/?utm_source=github&utm_medium=profile&utm_campaign=founder) for contact forms, quote requests and waitlists. Pick a template, copy the HTML, then send a test message and check the private inbox before you publish.
+
+One endpoint and 250 submissions a month are free. For client sites, the [$29 Founder pass](https://www.formsfort.com/pricing/?utm_source=github&utm_medium=profile&utm_campaign=founder) is a one-time payment for unlimited forms, JSON webhooks and emails without the FormsFort footer.
+
 ## Formal verification & open source
 
 - [crypto-tax-lean](https://github.com/mejiasd3v/crypto-tax-lean) — 87 Lean 4 theorems covering crypto taxes, prediction markets, CSV reconciliation, contractor payments, Stripe payouts and Delaware franchise tax.
@@ -29,7 +35,6 @@ One example is a trading statement that reports $93 after $7 in fees. The calcul
 | [RankBeagle](https://rankbeagle.com/) | Check how AI answers cite a brand after a name change. |
 | [TellPage](https://tellpage.app/) | Build a SaaS trust page and prepare answers to security questionnaires. |
 | [CryptoTaxList](https://www.cryptotaxlist.com/) | Compare crypto tax rules across countries. |
-| [FormsFort](https://formsfort.com/) | Collect form submissions without running a backend. |
 | [Is My Cookie Banner Legal?](https://ismycookiebannerlegal.com/) | See which trackers load before a visitor gives consent. |
 | [MiraCoche](https://miracoche.com/) | Search used cars for sale in Spain. |
 
