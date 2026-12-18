@@ -10,6 +10,8 @@ I built [FormsFort’s HTML form generator](https://www.formsfort.com/tools/html
 
 One endpoint and 250 submissions a month are free. For client sites, the [$29 Founder pass](https://www.formsfort.com/pricing/?utm_source=github&utm_medium=profile&utm_campaign=founder) is a one-time payment for unlimited forms, JSON webhooks and emails without the FormsFort footer.
 
+Working with a coding agent? The [FormsFort skill and MCP server](https://github.com/mejiasd3v/formsfort-skills) can prepare your form in HTML, React, Next.js or Astro. You approve it by email and keep the inbox key private.
+
 ## Formal verification & open source
 
 - [crypto-tax-lean](https://github.com/mejiasd3v/crypto-tax-lean) — 87 Lean 4 theorems covering crypto taxes, prediction markets, CSV reconciliation, contractor payments, Stripe payouts and Delaware franchise tax.
